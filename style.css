@@ -1666,3 +1666,10 @@ body.dark-mode .footer-links > small {
 @media (hover: none) {
   .spekers-card:hover, .organizer-card:hover, .theme-card:hover, .feature-card:hover, .faq-list details:hover { transform: none; }
 }
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
